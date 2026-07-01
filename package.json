@@ -1,0 +1,12 @@
+{
+  "name": "synka-app-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:frontend": "npm install --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "uvicorn backend.main:app --reload",
+    "start": "npm run dev:frontend"
+  }
+}
